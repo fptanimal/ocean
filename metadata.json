@@ -1,0 +1,6 @@
+{
+  "name": "Ocean CleanUp Miner",
+  "description": "A 2D environmental arcade game where you clear ocean pollution using a swinging hook mechanic. Collect trash, avoid sea life, and restore the water's clarity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
